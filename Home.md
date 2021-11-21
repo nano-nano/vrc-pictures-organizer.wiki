@@ -35,6 +35,8 @@ Windowsの場合、ショートカットを作成して「リンク先」のテ�
 （例）"C:\Users\hoge\VRChat Picture Organizer\VRChat Picture Organizer.exe" --auto
 ```
 
+<img width="301" alt="image" src="https://user-images.githubusercontent.com/29051777/142783790-34adc6e6-819e-48ea-9a4f-0897b0c758cd.png">
+
 - `--auto` 起動時に振り分け処理を自動で実行します
 
 ## トラブルシューティング
